@@ -7,3 +7,10 @@ My QA skills:
 - API Testing using Postman
 - JMeter
 - Selenium basics
+
+Tools I am learning:
+- Selenium WebDriver
+- TestNG
+- Maven
+- GitHub
+- Jenkins
