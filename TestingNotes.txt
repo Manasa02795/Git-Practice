@@ -1,0 +1,9 @@
+I am learning Git and GitHub.
+
+My QA skills:
+- Manual Testing
+- Web Application Testing
+- Mobile Testing
+- API Testing using Postman
+- JMeter
+- Selenium basics
